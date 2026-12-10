@@ -95,7 +95,7 @@ PMAP 8921 • (10) Interactivity: (0) Introduction
 
 Introduction to the class session on interactivity
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/11-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/11-content/
 
 
 https://youtu.be/gyVFhQNCp80
@@ -103,7 +103,7 @@ PMAP 8921 • (10) Interactivity: (1) Making interactive graphics
 
 Discussion of how to make interactive graphs in R with plotly (with ggplotly()), with flexdashboard, and with Shiny
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/11-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/11-content/
 
 
 https://youtu.be/lubDKJhlx9g
@@ -111,5 +111,5 @@ PMAP 8921 • (10) Interactivity: (2) Sharing content
 
 Discussion of how to share knitted R Markdown documents through RPubs and other online services
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/11-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/11-content/
 ```

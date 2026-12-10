@@ -1,11 +1,11 @@
 ---
 title: Syllabus
 pdf-title: "Data Visualization with R"
-pdf-subtitle: "PMAP 8551/4551 • Fall 2026"
+pdf-subtitle: "PMAP 8551/4551 • Spring 2027"
 pdf-note: |
-  The full version of the course syllabus, schedule, and all course materials is available online at <https://sneupane2.github.io/dataviz-pmap-8551/>. This is only a partially complete static version.
+  The full version of the course syllabus, schedule, and all course materials is available online at <https://sneupane2.github.io/dataviz-8551-sp27/>. This is only a partially complete static version.
 pdf-header-left: PMAP 8551/4551
-pdf-header-right: Fall 2026
+pdf-header-right: Spring 2027
 pdf-footer-left: Data Visualization with R
 reference-location: margin
 format: 

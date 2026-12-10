@@ -2,9 +2,9 @@
 
 <!-- README.md is generated from README.qmd. Please edit that file -->
 
-# Data Visualization with R <a href='https://sneupane2.github.io/dataviz-pmap-8551/'><img src='files/favicon-512.png' align="right" height="139" /></a>
+# Data Visualization with R <a href='https://sneupane2.github.io/dataviz-8551-sp27/'><img src='files/favicon-512.png' align="right" height="139" /></a>
 
-[PMAP 8551/4551 • Fall 2026](https://sneupane2.github.io/dataviz-pmap-8551/)<br>
+[PMAP 8551/4551 • Spring 2027](https://sneupane2.github.io/dataviz-8551-sp27/)<br>
 [Suresh N. Neupane](https://aysps.gsu.edu/profile/suresh-n-neupane/) • Andrew Young School of Policy Studies • Georgia State University
 
 ------------------------------------------------------------------------
@@ -16,7 +16,7 @@
 ## How to build the site
 
 1.  Install [RStudio](https://www.rstudio.com/products/rstudio/download/#download) version 2022.07.1 or later since it has a [Quarto](https://quarto.org/) installation embedded in it. Otherwise, download and install [Quarto](https://quarto.org/) separately.
-2.  Open `dataviz-pmap-8551.Rproj` to open an [RStudio Project](https://r4ds.hadley.nz/workflow-scripts.html#projects).
+2.  Open `dataviz-8551-sp27.Rproj` to open an [RStudio Project](https://r4ds.hadley.nz/workflow-scripts.html#projects).
 3.  If it’s not installed already, R *should* try to install the [{renv} package](https://rstudio.github.io/renv/) when you open the RStudio Project for the first time. If you don’t see a message about package installation, install it yourself by running `install.packages("renv")` in the R console.
 4.  Run `renv::restore()` in the R console to install all the required packages for this project.
 5.  Run `targets::tar_make()` in the R console to build everything.

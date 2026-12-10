@@ -686,7 +686,7 @@
 
 #show: doc => article(
   title: [Data Visualization with R],
-  subtitle: [PMAP 8551/4551 • Fall 2026],
+  subtitle: [PMAP 8551/4551 • Spring 2027],
   font: ("Barlow",),
   fontsize: 10pt,
   heading-family: ("Barlow",),
@@ -705,7 +705,7 @@
 // #let note-content = [*Note*#h(1em)The full version of the course syllabus, schedule, and all course materials is available online at #link("https://governancef25.classes.andrewheiss.com/"). This is only a partially complete static version.]
 #let note-content = [*NOTE*#h(1em)The full version of the course syllabus, schedule, and all course
 materials is available online at
-<https://sneupane2.github.io/dataviz-pmap-8551/>. This is only a partially
+<https://sneupane2.github.io/dataviz-8551-sp27/>. This is only a partially
 complete static version.
 ]
 

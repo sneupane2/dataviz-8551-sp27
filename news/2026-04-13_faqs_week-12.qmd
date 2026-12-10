@@ -840,5 +840,5 @@ For instance, imagine that in a document you load data, clean it, and plot it. S
 
 The best way to learn {targets} is to play with [their short little walkthrough tutorial here](https://books.ropensci.org/targets/walkthrough.html), which has you make a simple document that loads data, builds a regression model, and makes a plot.
 
-I use {targets} for all my projects ([including this course website!](https://github.com/sneupane2/dataviz-pmap-8551#targets-pipeline)) and it makes life a ton easier for any kind of project that involves more than one .qmd file or R script ([see this for an example](https://stats.andrewheiss.com/mountainous-mackerel/analysis/targets.html)). I *highly* recommend checking it out.
+I use {targets} for all my projects ([including this course website!](https://github.com/sneupane2/dataviz-8551-sp27#targets-pipeline)) and it makes life a ton easier for any kind of project that involves more than one .qmd file or R script ([see this for an example](https://stats.andrewheiss.com/mountainous-mackerel/analysis/targets.html)). I *highly* recommend checking it out.
 :::

@@ -64,7 +64,7 @@ PMAP 8921 • (14) Enhancing graphics
 
 Discussion of a typical statistics-to-publication-worthy-graphics workflow using R, ggplot, and Illustrator, and how recent R packages like patchwork and ggtext make it so you don't need Illustrator to make minor graphic design enhancements of your plots
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/10-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/10-content/
 
 
 https://youtu.be/L-tUSEMWrgE
@@ -72,5 +72,5 @@ PMAP 8921 • (14) Enhancing graphics: Example
 
 Demonstration of how to export a ggplot plot from R as a PDF or SVG and edit it in Illustrator or Gravit Designer
 
-Download the data and see the polished code at https://sneupane2.github.io/dataviz-pmap-8551/example/10-example/
+Download the data and see the polished code at https://sneupane2.github.io/dataviz-8551-sp27/example/10-example/
 ```

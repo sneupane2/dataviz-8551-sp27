@@ -67,7 +67,7 @@ PMAP 8921 • (9) Annotations: (0) Introduction
 
 Introduction to the class session on annotations
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/09-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/09-content/
 
 
 https://youtu.be/6p4K5_6KU9k
@@ -75,7 +75,7 @@ PMAP 8921 • (9) Annotations: (1) Fretting the little things
 
 Discussion of why it's important to fret about little details when designing plots and how little tweaks can enhance the accessibility and usability of your plots
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/09-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/09-content/
 
 
 https://youtu.be/fdR78oXb_fI
@@ -83,7 +83,7 @@ PMAP 8921 • (9) Annotations: (2) Text in plots
 
 Overview and examples of three main ways of adding text to ggplot plots in R
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/09-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/09-content/
   
 
 https://youtu.be/lV_Qak75E6I
@@ -91,7 +91,7 @@ PMAP 8921 • (9) Annotations: (3) Seeds
 
 Discussion of what seeds are and why they're important when dealing with pseudorandom numbers in R and ggplot2
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/09-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/09-content/
 
 
 https://youtu.be/gMSMsOy7KF0
@@ -99,6 +99,6 @@ PMAP 8921 • (9) Annotations: Example
 
 Demonstration of how to create add text, shape, and arrow annotations to a ggplot, as well as enhance minor graphical elements and use ggtext to style text
 
-Download the data and see the polished code at https://sneupane2.github.io/dataviz-pmap-8551/example/09-example/
+Download the data and see the polished code at https://sneupane2.github.io/dataviz-8551-sp27/example/09-example/
 
 ```
