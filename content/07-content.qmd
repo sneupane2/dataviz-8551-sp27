@@ -71,7 +71,7 @@ PMAP 8921 • (7) Relationships: (0) Introduction
 
 Introduction to the class session on relationships
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/07-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/07-content/
 
 
 https://youtu.be/fhlbFgo5UQU
@@ -79,7 +79,7 @@ PMAP 8921 • (7) Relationships: (1) The dangers of dual y-axes
 
 Discussion about why dual y-axes are dangerous and how you can avoid them 
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/07-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/07-content/
 
 
 https://youtu.be/emMc3qtw3z0
@@ -87,7 +87,7 @@ PMAP 8921 • (7) Relationships: (2) Visualizing correlations
 
 Overview of different methods for visualizing correlations, including scatterplots, scatterplot matrices, and correlograms
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/07-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/07-content/
 
   
 https://youtu.be/FsnM8e6P71g
@@ -95,7 +95,7 @@ PMAP 8921 • (7) Relationships: (3) Visualizing regressions
 
 Overview of different methods for visualizing regresison results, including coefficient plots and marginal effects plots
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/07-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/07-content/
 
 
 https://youtu.be/zfEAmJzfbkE
@@ -103,6 +103,6 @@ PMAP 8921 • (7) Relationships: Example
 
 Demonstration of how to create dual y-axes, scatterplot matrices, coefficient plots, and marginal effects plots with ggplot2 and R
 
-Download the data and see the polished code at https://sneupane2.github.io/dataviz-pmap-8551/example/07-example/
+Download the data and see the polished code at https://sneupane2.github.io/dataviz-8551-sp27/example/07-example/
   
 ```

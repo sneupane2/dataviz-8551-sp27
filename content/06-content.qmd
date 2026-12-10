@@ -69,7 +69,7 @@ PMAP 8921 • (6) Uncertainty: (0) Introduction
 
 Introduction to the class session on uncertainty.
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/06-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/06-content/
 
 
 https://youtu.be/TCQwkwlj4kM
@@ -77,7 +77,7 @@ PMAP 8921 • (6) Uncertainty: (1) Communicating uncertainty
 
 Discussion about why uncertainty is both important and difficult to communicate 
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/06-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/06-content/
 
 
 https://youtu.be/X6zPEOPo-2M
@@ -85,7 +85,7 @@ PMAP 8921 • (6) Uncertainty: (2) Visualizing uncertainty
 
 Overview of different methods for visualizing uncertainty, including histograms, density plots, ridge plots, box plots, violin plots, and half-versions of all these plots
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/06-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/06-content/
 
 
 https://youtu.be/40dW63jTbsk
@@ -93,6 +93,6 @@ PMAP 8921 • (6) Uncertainty: Example
 
 Demonstration of how to create histograms, density plots, ridge plots, box plots, violin plots with ggplot2 and R
 
-Download the data and see the polished code at https://sneupane2.github.io/dataviz-pmap-8551/example/06-example/
+Download the data and see the polished code at https://sneupane2.github.io/dataviz-8551-sp27/example/06-example/
   
 ```

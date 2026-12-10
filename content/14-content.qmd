@@ -81,7 +81,7 @@ PMAP 8921 • (13) Text: (0) Introduction
 
 Introduction to the class session on visualizing text
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/14-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/14-content/
 
 
 https://youtu.be/o6I49HotNOc
@@ -89,7 +89,7 @@ PMAP 8921 • (13) Text: (1) Qualitative text-based data
 
 Discussion of why it's hard to visualize text-based data and why word clouds aren't the greatest solution
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/14-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/14-content/
 
   
 https://youtu.be/Pdo7G9keXRM
@@ -97,7 +97,7 @@ PMAP 8921 • (13) Text: (2) Crash course in computational linguistics
 
 Overview of concepts in computational linguistics and other methods for analyzing large corpora of text
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/14-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/14-content/
   
 
 https://youtu.be/YeyZp8Dw55g
@@ -105,5 +105,5 @@ PMAP 8921 • (13) Text: Example
 
 Demonstration of how to use the tidytext and ggplot2 packages in R to visualize text
 
-Download the data and see the polished code at https://sneupane2.github.io/dataviz-pmap-8551/example/14-example/
+Download the data and see the polished code at https://sneupane2.github.io/dataviz-8551-sp27/example/14-example/
 ```

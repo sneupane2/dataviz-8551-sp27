@@ -252,8 +252,8 @@ get_gutenberg_books <- function() {
 
 set_up_python <- function() {
   library(reticulate)
-  virtualenv_create("dataviz-pmap-8551")
-  py_install("cleannlp", envname = "dataviz-pmap-8551")
+  virtualenv_create("dataviz-8551-sp27")
+  py_install("cleannlp", envname = "dataviz-8551-sp27")
 }
 
 tag_little_women <- function(raw_text) {
@@ -292,7 +292,7 @@ tag_little_women <- function(raw_text) {
     doc_name = "chapter_number")
   
   # Use spaCy
-  reticulate::use_virtualenv("dataviz-pmap-8551", required = TRUE)
+  reticulate::use_virtualenv("dataviz-8551-sp27", required = TRUE)
   cnlp_init_spacy("en_core_web_sm")
   spacy <- cnlp_annotate(little_women_to_tag, 
     text_name = "text", 

@@ -91,7 +91,7 @@ PMAP 8921 • (12) Space: (0) Introduction
 
 Introduction to the class session on visualizing space and geography
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/12-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/12-content/
 
 
 https://youtu.be/acP8mwyLNt0
@@ -99,7 +99,7 @@ PMAP 8921 • (12) Space: (1) Maps and truth
 
 Discussion of how not to lie with maps and different projections can distort or enhance the truth
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/12-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/12-content/
 
   
 https://youtu.be/OqKdU0qzfjA
@@ -107,7 +107,7 @@ PMAP 8921 • (12) Space: (2) Putting data on maps
 
 Discussion of different methods for visualizing data in maps
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/12-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/12-content/
   
   
 https://youtu.be/qbrnzSRPyb0
@@ -115,12 +115,12 @@ PMAP 8921 • (12) Space: (3) GIS in R with sf
 
 Brief overview of key GIS concepts + how to use the sf package in R to make maps
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/12-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/12-content/
   
 https://youtu.be/Opzwtegvuv4
 PMAP 8921 • (12) Time: Example
 
 Demonstration of how to use the sf and ggplot2 packages in R to plot shapefiles and make maps
 
-Download the data and see the polished code at https://sneupane2.github.io/dataviz-pmap-8551/example/12-example/
+Download the data and see the polished code at https://sneupane2.github.io/dataviz-8551-sp27/example/12-example/
 ```

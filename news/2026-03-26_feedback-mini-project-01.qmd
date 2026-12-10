@@ -35,7 +35,7 @@ First, I'll load and clean the data so I can illustrate stuff below:
 library(tidyverse)
 
 measles_raw <- read_csv(
-  "https://sneupane2.github.io/dataviz-pmap-8551/projects/01-mini-project/data/measles_cases_year.csv"
+  "https://sneupane2.github.io/dataviz-8551-sp27/projects/01-mini-project/data/measles_cases_year.csv"
 )
 
 # Create a new column with nicer region names. See the official WHO regions:

@@ -73,7 +73,7 @@ PMAP 8921 • (11) Time: (0) Introduction
 
 Introduction to the class session on visualizing time
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/13-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/13-content/
 
 
 https://youtu.be/yuBMJF0ncyI
@@ -81,7 +81,7 @@ PMAP 8921 • (11) Time: (1) Axis issues
 
 Discussion of when it's okay and not okay to truncate axes
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/13-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/13-content/
 
 
 https://youtu.be/EGTUsCjpAQw
@@ -89,7 +89,7 @@ PMAP 8921 • (11) Time: (2) Visualizing time
 
 Discussion of different methods for visualizing trends in time
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/13-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/13-content/
   
   
 https://youtu.be/xP6rvggkk9w
@@ -97,12 +97,12 @@ PMAP 8921 • (11) Time: (3) Starting, ending, and decomposing time
 
 Discussion of the importance of choosing good start and end points when visualizing time + the need to watch out for seasonality and other underlying trends in your data
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/13-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/13-content/
 
 https://youtu.be/ObnRqO4zTY8
 PMAP 8921 • (11) Time: Example
 
 Demonstration of how to use the tidyquant package in R to plot changes in time with ggplot2 using data from the US Federal Reserve
 
-Download the data and see the polished code at https://sneupane2.github.io/dataviz-pmap-8551/example/13-example/
+Download the data and see the polished code at https://sneupane2.github.io/dataviz-8551-sp27/example/13-example/
 ```

@@ -78,7 +78,7 @@ PMAP 8921 • (8) Comparisons: (0) Introduction
 
 Introduction to the class session on comparisons
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/08-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/08-content/
 
 
 https://youtu.be/iJOPwPYxZZE
@@ -86,7 +86,7 @@ PMAP 8921 • (8) Comparisons: (1) The dangers of dual y-axes
 
 Overview of different methods for visualizing comparisons, including bar and lollipop charts, small multiples, sparklines, and bump plots
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/08-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/08-content/
 
 
 https://youtu.be/Gv1U8IPxiOY
@@ -94,7 +94,7 @@ PMAP 8921 • (8) Comparisons: (2) Reproducible examples
 
 Discussion of best practices for creating reproducible examples with R when debugging
 
-Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-pmap-8551/content/08-content/
+Access the slides, code, and other materials at the course website at https://sneupane2.github.io/dataviz-8551-sp27/content/08-content/
   
 See also "What's a reproducible example and how do I do one?" (https://community.rstudio.com/t/faq-whats-a-reproducible-example-reprex-and-how-do-i-do-one/5219) and "So you've been asked to make a reprex" (https://www.jessemaegan.com/post/so-you-ve-been-asked-to-make-a-reprex/)
 
@@ -104,6 +104,6 @@ PMAP 8921 • (8) Comparisons: Example
 
 Demonstration of how to create small multiples, sparklines, and slopegraphs with ggplot2 and R
 
-Download the data and see the polished code at https://sneupane2.github.io/dataviz-pmap-8551/example/08-example/
+Download the data and see the polished code at https://sneupane2.github.io/dataviz-8551-sp27/example/08-example/
   
 ```
