@@ -25,6 +25,9 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
 
+      - name: Prefer HTTPS remotes for GitHub packages
+        run: git config --global url."https://github.com/".insteadOf "git://github.com/"
+
       - name: Install Linux system dependencies
         run: |
           sudo apt-get update
@@ -56,6 +59,8 @@ jobs:
 
       - name: Restore renv dependencies
         uses: r-lib/actions/setup-renv@v2
+        env:
+          GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Install supplemental build packages
         run: Rscript -e 'install.packages(c("chromote", "countrycode", "latex2exp", "pdftools"))'
