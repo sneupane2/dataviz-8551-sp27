@@ -42,7 +42,7 @@ penguins <- penguins |>
 
 ### Recreate plot
 
-Use `ggplot()` and `ggplotly()` to recreate [the interactive plot from the instructions website](https://andrewheiss.quarto.pub/datavizsp26_11-exercise-recreate/interactive-plots.html).
+Use `ggplot()` and `ggplotly()` to recreate the interactive penguin plot described in the hints below (follow the course example for the interactive workflow: <https://sneupane2.github.io/dataviz-8551-sp27/example/11-example.html>).
 
 ```{r}
 # Do that here
@@ -51,7 +51,7 @@ Use `ggplot()` and `ggplotly()` to recreate [the interactive plot from the instr
 
 **Some hints!**
 
-- Don't try to make this interactive right away! [Just like in the example](https://sneupane2.github.io/dataviz-pmap-8551/example/11-example.html){target="_blank"}, first make a regular static version before feeding it into `ggplotly()`.
+- Don't try to make this interactive right away! [Just like in the example](https://sneupane2.github.io/dataviz-8551-sp27/example/11-example.html){target="_blank"}, first make a regular static version before feeding it into `ggplotly()`.
 - The points are colored with three of R's built-in colors: `darkorange`, `purple`, and `cyan4`. Use `scale_color_manual()` to change the default colors to these (using something like `values = c("darkorange", "purple", "cyan4")`).
 - The points are a little bigger than the default size. Use `size = BLAH` in `geom_point()` to adjust them (but make sure you don't use that inside `aes()`!).
 - Notice that the points use different shapes for each species as well as color!
@@ -64,7 +64,7 @@ Use `ggplot()` and `ggplotly()` to recreate [the interactive plot from the instr
   Bill length: X mm
   ```
 
-  You'll need to make a new column in the penguins dataset named `label` (or whatever you want to call it) that builds that label using that template. [The example will be useful](https://sneupane2.github.io/dataviz-pmap-8551/example/11-example.html#including-more-information-in-the-tooltip){target="_blank"}.
+  You'll need to make a new column in the penguins dataset named `label` (or whatever you want to call it) that builds that label using that template. [The example will be useful](https://sneupane2.github.io/dataviz-8551-sp27/example/11-example.html#including-more-information-in-the-tooltip){target="_blank"}.
 
   ::: {.callout-tip collapse="true"}
   ### Bonus tip!

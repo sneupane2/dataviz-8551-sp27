@@ -127,7 +127,7 @@ YES! You can (and should!)! In the past I've had students make portfolio website
 
 I've had students use these websites when applying for jobs, showing potential employers what they've made and what they can do. Having a URL for a site is a really easy way to share the things you make and show off the things you can do.
 
-[My own personal website](https://www.andrewheiss.com/) is built with Quarto and has listings for different talks and research projects and blog posts. Lots and lots and lots of people do the same thing. I'd *highly recommend* building one for yourself. [See this little workshop I teach](https://andrewheiss.github.io/quarto-websites_2025-10/) for a bunch of extra resources and tips for creating your own website.
+[My own personal website](https://www.andrewheiss.com/) is built with Quarto and has listings for different talks and research projects and blog posts. Lots and lots and lots of people do the same thing. I'd *highly recommend* building one for yourself. The official Quarto websites documentation is a great next step if you want to build a personal or project site.
 
 ### Can I customize the URL for my site? Like www.myname.com?
 
@@ -135,7 +135,7 @@ Yep! You can buy a domain name and point it to your website so that people can g
 
 Though technically you **can't** use custom domains with Posit Connect Cloud—you'd need to publish your site elsewhere, like at GitHub Pages, which is also free, just a little more complicated to set up. [There are complete instructions here](https://quarto.org/docs/publishing/github-pages.html) (and [here are the instructions](https://quarto.org/docs/publishing/github-pages.html#custom-domain) for managing the domain name if you have one).
 
-[See these slides and resources too](https://andrewheiss.github.io/quarto-websites_2025-10/materials/publishing/).
+See also Quarto’s guide to [publishing websites](https://quarto.org/docs/websites/website-tools.html).
 
 
 ### Do people use Plotly and Quarto dashboards and websites in the real world?
@@ -219,7 +219,7 @@ girafe(ggobj = plot_thing)
 
 ### How did you get the two value text boxes to stack on top of each other in the bottom row?
 
-First, make sure you check the answer key for Exercise 11 on iCollege—the [complete code](https://andrewheiss.quarto.pub/datavizsp26_11-exercise-answers/dashboard-code.html) for the dashboard that you had to recreate is there.
+First, make sure you check the answer key for Exercise 11 on iCollege—the complete dashboard code for the recreation task is there.
 
 In short, you do something like this for the second row. Having the two value boxes in one column makes them stack:
 

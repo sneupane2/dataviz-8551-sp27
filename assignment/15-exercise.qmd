@@ -1,6 +1,6 @@
 ---
 title: "Truth, beauty, and data revisited"
-date: "2026-12-08"
+date: "2027-04-30"
 engine: knitr
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "#TidyTuesday"
-date: "2026-12-08"
+date: "2027-04-30"
 ---
 
 The objectives of this class include "Be curious and confident in consuming and producing data visualizations", "Feel comfortable with R", and "Share data and graphics in open forums." To help you with this, you will participate in a #TidyTuesday challenge.
@@ -35,7 +35,7 @@ On iCollege, you'll submit two things:
 1. A rendered Quarto document with your code and output
 2. A link to wherever you've shared your TidyTuesday creation (Bluesky, LinkedIn, Instagram, a webpage or blog, or whatever).
 
-You need to submit this **before May 2, 2027** (the last after the day of class). I recommend *not* waiting until the last week to do it.
+You need to submit this **by April 30, 2027** (the final deadline for session work). I recommend *not* waiting until the last week to do it.
 
 You'll be graded based on the check system we use for all other assignments:
 

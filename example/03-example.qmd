@@ -1,6 +1,6 @@
 ---
 title: "Mapping data to graphics"
-date: "2026-09-07"
+date: "2027-01-25"
 date_end: "2026-09-11"
 ---
 
