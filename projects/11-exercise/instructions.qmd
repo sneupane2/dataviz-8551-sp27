@@ -35,12 +35,6 @@ In this exercise, you're going to create a whole Quarto website and publish it o
 
 In addition to the regular single standalone Quarto documents you've been making all semester, [Quarto can make websites](https://quarto.org/docs/websites/).
 
-::: {.callout-note}
-### Bonus materials!
-
-[I have a whole workshop website on making Quarto websites](https://andrewheiss.github.io/quarto-websites_2025-10/){target="_blank"} if you're interested in making more official websites like a personal website or a website for a research project or event. Check out all the slides and materials there to learn more.
-:::
-
 Quarto websites are collections of multiple `.qmd` files that you stitch together into one combined website. **There are very few differences between what you've done so far this semester with single `.qmd` files and what you'll do here with multiple `.qmd` files.** You'll type text and run R chunks in different `.qmd` files that I've given you.
 
 The main new thing here is a file named `_quarto.yml`, which controls how the website is built and what pages show up in the navigation bar. I've given you a `_quarto.yml` file already—**you only need to change your name and the date**. It looks like this:
@@ -202,7 +196,7 @@ Here's a little (soundless) video showing the whole process (with step-by-step i
    ...
    [✓] Uploading files
    [✓] Publishing site
-   [✓] Published: https://connect.posit.cloud/andrewheiss/content/019d2139-259d-5450-38fe-a29aaaa7c522
+   [✓] Published: https://connect.posit.cloud/YOURNAME/content/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
    ```
 
    Copy that URL and visit it in your browser. It will take you to your Posit Connect Cloud dashboard where you can edit your site settings and see all the other sites you've published there.

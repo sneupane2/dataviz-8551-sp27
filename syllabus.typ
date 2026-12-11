@@ -729,17 +729,17 @@ complete static version.
 #grid-col[
 ====== Instructor
 <instructor>
--  #link("https://www.andrewheiss.com")[Dr.~Andrew Heiss]
--  55 Park Place NE, Room 464
--  aheiss\@gsu.edu
--  #link("https://bsky.app/profile/andrew.heiss.phd")[Bluesky]
+-  #link("https://aysps.gsu.edu/profile/suresh-n-neupane/")[Dr.~Suresh Nath Neupane]
+-  55 Park Place NE, Room 473
+-  sneupane2\@gsu.edu
+-  #link("https://www.linkedin.com/in/sureshnathneupane/")[LinkedIn]
 
 ]
 #grid-col[
 ====== Course details
 <course-details>
 -  Any day
--  January 12--May 4, 2026
+-  January 11--May 3, 2027
 -  Asynchronous
 -  Anywhere
 
@@ -1203,52 +1203,52 @@ You can find descriptions for all the assignments on the #link("./assignment/ind
       if style != none and "background" in style { style.background }
     },
  table.hline(y: 1, start: 0, end: 3, stroke: 0.05em + black),
- table.hline(y: 8, start: 0, end: 3, stroke: 0.05em + black),
- table.hline(y: 20, start: 0, end: 3, stroke: 0.05em + black),
- table.hline(y: 35, start: 0, end: 3, stroke: 0.05em + black),
- table.hline(y: 39, start: 0, end: 3, stroke: 0.1em + black),
+ table.hline(y: 7, start: 0, end: 3, stroke: 0.05em + black),
+ table.hline(y: 18, start: 0, end: 3, stroke: 0.05em + black),
+ table.hline(y: 34, start: 0, end: 3, stroke: 0.05em + black),
+ table.hline(y: 40, start: 0, end: 3, stroke: 0.1em + black),
  table.hline(y: 0, start: 0, end: 3, stroke: 0.1em + black),
     // tinytable lines before
 
     // tinytable cell content after
 table.cell(colspan: 3)[Foundations],
-[Session 1], [January 12–January 16], [Truth, beauty, and data + R and tidyverse],
+[Session 1], [January 11–January 15], [Truth, beauty, and data + R and tidyverse],
+[Session 2], [January 18–January 22], [Graphic design],
 [], [January 19], [Assignment for session 1 due _(due by 11:59 PM)_],
-[Session 2], [January 19–January 23], [Graphic design],
+[Session 3], [January 25–January 29], [Mapping data to graphics],
 [], [January 26], [Assignment for session 2 due _(due by 11:59 PM)_],
-[Session 3], [January 26–January 30], [Mapping data to graphics],
-[], [February  2], [Assignment for session 3 due _(due by 11:59 PM)_],
 table.cell(colspan: 3)[Core types of graphics],
-[Session 4], [February  2–February  6], [Amounts and proportions],
+[Session 4], [February  1–February  5], [Amounts and proportions],
+[], [February  2], [Assignment for session 3 due _(due by 11:59 PM)_],
+[Session 5], [February  8–February 12], [Themes],
 [], [February  9], [Assignment for session 4 due _(due by 11:59 PM)_],
-[Session 5], [February  9–February 13], [Themes],
+[Session 6], [February 15–February 19], [Uncertainty],
 [], [February 16], [Assignment for session 5 due _(due by 11:59 PM)_],
-[Session 6], [February 16–February 20], [Uncertainty],
+[Session 7], [February 22–February 26], [Relationships],
 [], [February 23], [Assignment for session 6 due _(due by 11:59 PM)_],
-[Session 7], [February 23–February 27], [Relationships],
+[Session 8], [March  1–March  5], [Comparisons],
 [], [March  2], [Assignment for session 7 due _(due by 11:59 PM)_],
-[Session 8], [March  2–March  6], [Comparisons],
-[], [March  9], [Assignment for session 8 due _(due by 11:59 PM)_],
-[Project], [March  9], [Mini project 1 due _(due by 11:59 PM)_],
 table.cell(colspan: 3)[Special applications],
-[Session 9], [March  9–March 13], [Annotations],
+[Session 9], [March  8–March 12], [Annotations],
+[], [March  9], [Assignment for session 8 due _(due by 11:59 PM)_],
+[Project], [March 12], [Mini project 1 due _(due by 11:59 PM)_],
+[Project], [March 15–March 21], [Spring break!],
+[Session 10], [March 22–March 26], [Enhancing graphics],
 [], [March 23], [Assignment for session 9 due _(due by 11:59 PM)_],
-[Project], [March 16–March 22], [Spring break!],
-[Session 10], [March 23–March 27], [Enhancing graphics],
+[Session 11], [March 29–April  2], [Interactivity],
 [], [March 30], [Assignment for session 10 due _(due by 11:59 PM)_],
-[Session 11], [March 30–April  3], [Interactivity],
+[Session 12], [April  5–April  9], [Space],
 [], [April  6], [Assignment for session 11 due _(due by 11:59 PM)_],
-[Session 12], [April  6–April 10], [Space],
+[Session 13], [April 12–April 16], [Time],
 [], [April 13], [Assignment for session 12 due _(due by 11:59 PM)_],
-[Project], [April 13], [Mini project 2 due _(due by 11:59 PM)_],
-[Session 13], [April 20–April 17], [Time],
+[Project], [April 16], [Mini project 2 due _(due by 11:59 PM)_],
+[Session 14], [April 19–April 23], [Text],
 [], [April 20], [Assignment for session 13 due _(due by 11:59 PM)_],
-[Session 14], [April 20–April 24], [Text],
-[], [April 27], [Assignment for session 14 due _(due by 11:59 PM)_],
 table.cell(colspan: 3)[Conclusions],
-[Session 15], [April 27–April 28], [Truth, beauty, and data revisited],
-[], [April 28], [Assignment for session 15 due _(due by 11:59 PM)_],
-[Project], [April 28], [Final deadline for \#TidyTuesday creation _(due by 11:59 PM)_],
+[Session 15], [April 26], [Truth, beauty, and data revisited],
+[], [April 27], [Assignment for session 14 due _(due by 11:59 PM)_],
+[], [April 30], [Assignment for session 15 due _(due by 11:59 PM)_],
+[Project], [April 30], [Final deadline for \#TidyTuesday creation _(due by 11:59 PM)_],
 [Project], [May  3], [Final project due _(due by 11:59 PM)_],
 
     // tinytable footer after

@@ -1,6 +1,6 @@
 ---
 title: "Enhancing graphics"
-date: "2026-11-03"
+date: "2027-03-30"
 ---
 
 ```{r setup, include=FALSE}

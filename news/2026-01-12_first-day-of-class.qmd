@@ -1,6 +1,6 @@
 ---
 title: "First day of class!"
-date: "2026-08-24T08:52"
+date: "2027-01-11T08:52"
 categories: [getting started]
 ---
 

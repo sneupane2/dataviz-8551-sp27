@@ -21,5 +21,6 @@ penguins <- penguins |>
   drop_na(sex)
 ```
 
-<!-- Follow the instructions and hints at https://andrewheiss.quarto.pub/datavizsp26_11-exercise-recreate/instructions.html#task-3-dashboard -->
-<!-- Add whatever chunks, headings, rows, and columns below to recreate the dashboard at https://andrewheiss.quarto.pub/datavizsp26_11-exercise-recreate/dashboard.html -->
+<!-- Follow the instructions and hints in instructions.qmd#task-3-dashboard -->
+<!-- Add whatever chunks, headings, rows, and columns below to recreate the dashboard described there -->
+<!-- Course example for interactive techniques: https://sneupane2.github.io/dataviz-8551-sp27/example/11-example.html -->

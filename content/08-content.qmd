@@ -1,6 +1,6 @@
 ---
 title: "Comparisons"
-date: "2026-10-12"
+date: "2027-03-01"
 date_end: "2026-10-16"
 ---
 
