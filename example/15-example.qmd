@@ -1,7 +1,6 @@
 ---
 title: "Truth, beauty, and data revisited"
 date: "2027-04-26"
-date_end: "2026-12-04"
 ---
 
 If you're interested in learning more about data storytelling and science communication, check out these resources:

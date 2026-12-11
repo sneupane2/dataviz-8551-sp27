@@ -1,7 +1,7 @@
 ---
 title: "Truth, beauty, and data + R and tidyverse"
 date: "2027-01-11"
-date_end: "2026-08-28"
+date_end: "2027-01-15"
 ---
 
 ```{r slides-videos, echo=FALSE, include=FALSE}
