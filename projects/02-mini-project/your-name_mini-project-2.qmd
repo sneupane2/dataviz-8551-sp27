@@ -1,6 +1,6 @@
 ---
 title: "Global refugees"
-subtitle: "Mini project 2 --- PMAP 8551, Fall 2026"
+subtitle: "Mini project 2 --- PMAP 8551, Spring 2027"
 author: "YOUR NAME HERE"
 date: "DATE GOES HERE"
 date-format: "long"
