@@ -25,7 +25,7 @@ bibliography: files/bib/readings.bib
 csl: files/bib/chicago-author-date.csl
 
 website:
-  title: "Data Visualization with R"
+  title: "Data Analysis Visualization"
   description: "Use R, ggplot2, and the principles of graphic design to create beautiful and truthful visualizations of data"
   site-url: "https://sneupane2.github.io/dataviz-8551-sp27/"
 
