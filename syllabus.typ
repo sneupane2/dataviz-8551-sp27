@@ -685,7 +685,7 @@
 )
 
 #show: doc => article(
-  title: [Data Visualization with R],
+  title: [Data Analysis Visualization],
   subtitle: [PMAP 8551/4551 • Spring 2027],
   font: ("Barlow",),
   fontsize: 10pt,
