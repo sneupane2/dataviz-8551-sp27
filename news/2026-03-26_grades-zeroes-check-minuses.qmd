@@ -1,6 +1,6 @@
 ---
 title: "Grades, zeroes, and ✓−s in the gradebook"
-date: "2026-10-29T13:05"
+date: "2027-03-18T13:05"
 categories: [course details]
 draft: true
 ---

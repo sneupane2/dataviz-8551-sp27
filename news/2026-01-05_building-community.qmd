@@ -1,6 +1,6 @@
 ---
 title: "Building a course community"
-date: "2026-08-17T12:35"
+date: "2027-01-04T12:35"
 categories: [advice]
 ---
 

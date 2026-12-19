@@ -1,6 +1,6 @@
 ---
 title: "Copy, paste, and tweak"
-date: "2026-09-07T23:06"
+date: "2027-01-25T23:06"
 categories: [advice]
 ---
 

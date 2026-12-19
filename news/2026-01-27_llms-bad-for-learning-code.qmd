@@ -1,6 +1,6 @@
 ---
 title: "LLMs are bad and dangerous for learning how to code in this class"
-date: "2026-09-08T11:27"
+date: "2027-01-26T11:27"
 categories: [advice]
 toc-depth: 4
 reference-location: margin

@@ -1,6 +1,6 @@
 ---
 title: "Week 2 FAQs"
-date: "2026-09-08T16:07"
+date: "2027-01-26T16:07"
 categories: [FAQs]
 filters:
   - preview-colour

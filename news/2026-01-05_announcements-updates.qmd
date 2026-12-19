@@ -1,6 +1,6 @@
 ---
 title: "Announcements and updates"
-date: "2026-08-17T11:55"
+date: "2027-01-04T11:55"
 categories: [getting started]
 ---
 

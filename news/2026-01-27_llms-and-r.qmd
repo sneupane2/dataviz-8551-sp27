@@ -1,6 +1,6 @@
 ---
 title: "FAQs about LLMs, R, and this class"
-date: "2026-09-08T11:35"
+date: "2027-01-26T11:35"
 categories: [FAQs]
 toc-depth: 4
 ---

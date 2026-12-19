@@ -1,6 +1,6 @@
 ---
 title: "Class website future"
-date: "2026-12-05T12:57"
+date: "2027-04-24T12:57"
 categories: [course details]
 draft: true
 ---

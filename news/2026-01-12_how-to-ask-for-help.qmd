@@ -1,6 +1,6 @@
 ---
 title: "How to ask for help"
-date: "2026-08-24T09:02"
+date: "2027-01-11T09:02"
 categories: [advice]
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Making cleaner, nicer Quarto documents"
-date: "2026-09-07T23:21"
+date: "2027-01-25T23:21"
 categories: [advice]
 toc-depth: 5
 ---

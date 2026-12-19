@@ -1,6 +1,6 @@
 ---
 title: "Important R stuff"
-date: "2026-08-17T12:13"
+date: "2027-01-04T12:13"
 categories: [getting started]
 ---
 
