@@ -173,7 +173,7 @@ The indentation of the YAML section matters, especially when you have settings n
 ---
 title: "My document"
 author: "My name"
-date: "January 12, 2026"
+date: "January 11, 2027"
 format: 
   html_document: 
     toc: yes
