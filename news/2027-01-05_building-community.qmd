@@ -1,6 +1,8 @@
 ---
 title: "Building a course community"
 date: "2027-01-04T12:35"
+aliases:
+  - 2026-01-05_building-community.html
 categories: [advice]
 ---
 

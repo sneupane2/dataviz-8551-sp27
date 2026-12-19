@@ -1,11 +1,13 @@
 ---
 title: "FAQs about LLMs, R, and this class"
 date: "2027-01-26T11:35"
+aliases:
+  - 2026-01-27_llms-and-r.html
 categories: [FAQs]
 toc-depth: 4
 ---
 
-So [in the previous announcement post](2026-01-27_llms-bad-for-learning-code.qmd), I (repeatedly and forcefully!) made the point that LLMs are bad and dangerous for learning to code. You have to know what you're doing first, and the only want to get to that point is to build up a foundation of knowledge.
+So [in the previous announcement post](2027-01-27_llms-bad-for-learning-code.qmd), I (repeatedly and forcefully!) made the point that LLMs are bad and dangerous for learning to code. You have to know what you're doing first, and the only want to get to that point is to build up a foundation of knowledge.
 
 With that, here are some common questions I get about R and AI/LLMs.
 

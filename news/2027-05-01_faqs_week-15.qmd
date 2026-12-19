@@ -1,6 +1,8 @@
 ---
 title: "Week 15 FAQs"
 date: "2027-04-23T13:00"
+aliases:
+  - 2026-05-01_faqs_week-15.html
 categories: [FAQs]
 toc-depth: 4
 draft: true

@@ -1,6 +1,8 @@
 ---
 title: "Copy, paste, and tweak"
 date: "2027-01-25T23:06"
+aliases:
+  - 2026-01-26_copy-paste-tweak.html
 categories: [advice]
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: "First day of class!"
 date: "2027-01-11T08:52"
+aliases:
+  - 2026-01-12_first-day-of-class.html
 categories: [getting started]
 ---
 

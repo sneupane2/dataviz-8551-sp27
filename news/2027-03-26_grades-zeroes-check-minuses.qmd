@@ -1,6 +1,8 @@
 ---
 title: "Grades, zeroes, and ✓−s in the gradebook"
 date: "2027-03-18T13:05"
+aliases:
+  - 2026-03-26_grades-zeroes-check-minuses.html
 categories: [course details]
 draft: true
 ---

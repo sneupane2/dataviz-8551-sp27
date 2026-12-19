@@ -1,6 +1,8 @@
 ---
 title: "Week 12 FAQs"
 date: "2027-04-05T14:57"
+aliases:
+  - 2026-04-13_faqs_week-12.html
 categories: [FAQs]
 toc-depth: 4
 draft: true
@@ -86,7 +88,7 @@ ggplot(data = mpg, mapping = aes(x = displ, y = hwy, color = drv)) +
   geom_point()
 ```
 
-[Recall from this FAQ post](2026-02-03_faqs_week-03.qmd#why-does-aes-sometimes-appear-in-ggplot-and-sometimes-in-geom_whatever) that anything you set in `ggplot()`, both `data` and `aes()`, applies to all the other geom layers that come afer. If you're plotting one layer of geographic data, this will totally work, since the `only_georgia` dataset here will apply to all the other geom layers (and here, there's only one of those):
+[Recall from this FAQ post](2027-02-03_faqs_week-03.qmd#why-does-aes-sometimes-appear-in-ggplot-and-sometimes-in-geom_whatever) that anything you set in `ggplot()`, both `data` and `aes()`, applies to all the other geom layers that come afer. If you're plotting one layer of geographic data, this will totally work, since the `only_georgia` dataset here will apply to all the other geom layers (and here, there's only one of those):
 
 ```{.r}
 ggplot(data = only_georgia) +
@@ -754,7 +756,7 @@ Yep and yep! You can do all sorts of neat statistics and data transformations wi
 
 In these later sessions, I've had you do things with data from different places on the internet. Some of you used [`osrmRoute()`](https://www.andrewheiss.com/blog/2023/06/01/geocoding-routing-openstreetmap-r/#routing) in exercise 12 to create a mapped route between cities. Some of you used [{tidygeocoder}](../example/12-example.qmd#automatic-geocoding-by-address) to geocode addresses in exercise 12. In past sessions you've used `WDI()` to download data from the World Bank.
 
-When you render a document, R starts with a brand new empty session without any packages or data loaded, and then it runs all your chunks to load packages, load data, and run all your other code. If you have code that grabs data from the internet, **it will run every time you render your document**. [Remember my suggestion to render often](2026-01-26_cleaner-nicer-qmd-output.qmd#render-often)? You'll re-download the data, re-create routes, re-geocode addresses, and so on every time you keep re-rendering. This is excessive, slow, and—most especially—bad R etiquette. You don't want to keep accessing those servers and recalculate things and redownload things you don't need to update. 
+When you render a document, R starts with a brand new empty session without any packages or data loaded, and then it runs all your chunks to load packages, load data, and run all your other code. If you have code that grabs data from the internet, **it will run every time you render your document**. [Remember my suggestion to render often](2027-01-26_cleaner-nicer-qmd-output.qmd#render-often)? You'll re-download the data, re-create routes, re-geocode addresses, and so on every time you keep re-rendering. This is excessive, slow, and—most especially—bad R etiquette. You don't want to keep accessing those servers and recalculate things and redownload things you don't need to update. 
 
 BUT at the same time, you should care about reproducibility. You want others—and future you—to be able to run your code and create the same plots and tables and get the same data. But you don't want to do all that excessively and impolitely.
 

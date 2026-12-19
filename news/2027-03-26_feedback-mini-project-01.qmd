@@ -1,6 +1,8 @@
 ---
 title: "Mini project 1 feedback"
 date: "2027-03-18T00:15"
+aliases:
+  - 2026-03-26_feedback-mini-project-01.html
 categories: [FAQs, feedback]
 toc-depth: 4
 draft: true
@@ -78,7 +80,7 @@ measles <- measles_raw |>
 
 > Your rendered document has warnings and package loading messages.
 
-You should turn off those warnings and messages. See [this](2026-01-26_cleaner-nicer-qmd-output.qmd#clean-up-warnings-and-messages) and [this](2026-02-10_faqs_week-04.qmd#how-can-i-hide-warnings-and-messages) for more about how.
+You should turn off those warnings and messages. See [this](2027-01-26_cleaner-nicer-qmd-output.qmd#clean-up-warnings-and-messages) and [this](2027-02-10_faqs_week-04.qmd#how-can-i-hide-warnings-and-messages) for more about how.
 
 
 ### Raw LLM output
@@ -89,7 +91,7 @@ I provided starter code that loads the data and adds a new column with nicer reg
 
 Also, you shouldn't be using code directly from LLMs with things like `%>%` instead of `|>` or `summarise()` instead of `summarize()` or `na.rm = TRUE` where it's not necessary or `.groups = "drop"` where it's not necessary or labels and text and titles that are written by an AI, and so on. 
 
-Remember this: [LLMs are bad and dangerous for learning how to code in this class](2026-01-27_llms-bad-for-learning-code.qmd).
+Remember this: [LLMs are bad and dangerous for learning how to code in this class](2027-01-27_llms-bad-for-learning-code.qmd).
 
 
 ### Figure in the document doesn't match the standalone image
@@ -121,7 +123,7 @@ ggsave("output.png", my_neat_plot, width = 9, height = 3)
 
 If you do that ↑ you'll get a saved PDF and PNG that are each 9 inches wide and 3 inches tall. I chose those arbitrarily here, but most of you tinkered with those numbers to make sure everything fit nicely (like, you purposely widened and shortened the plot to make sure everything fit nicely).
 
-HOWEVER, notice that the plot that that chunk spits out is actually a square and not long and short like you hoped. That's because `ggsave()` and Quarto chunks set their dimensions independently. Even though you told the figure to be 9×3 in `ggsave()`, it'll show as a square in Quarto because the default image size there is 7×7 ([see here](2026-02-10_faqs_week-04.qmd#how-can-i-control-the-dimensions-of-my-figures)).
+HOWEVER, notice that the plot that that chunk spits out is actually a square and not long and short like you hoped. That's because `ggsave()` and Quarto chunks set their dimensions independently. Even though you told the figure to be 9×3 in `ggsave()`, it'll show as a square in Quarto because the default image size there is 7×7 ([see here](2027-02-10_faqs_week-04.qmd#how-can-i-control-the-dimensions-of-my-figures)).
 
 To fix it, use chunk options to set the dimensions. Now it'll show as 9×3:
 
@@ -183,7 +185,7 @@ ggplot(cases_summarized, aes(x = region, y = total_cases)) +
   geom_col()
 ```
 
-In that plot, the regions on the x-axis are in alphabetic order. If we want to tell a better story, though, it's helpful to reorder them so that we can more easily see which regions have the most and least measles cases. [See here for more about reordering categories](2026-03-03_faqs_week-07.qmd#i-want-my-bars-to-be-sorted-in-my-plot.-how-can-i-control-their-order). We can sort the data and then use `fct_inorder()` from the {forcats} package (also one of the nine that gets loaded with `library(tidyverse)`) to lock these region names in the right order:
+In that plot, the regions on the x-axis are in alphabetic order. If we want to tell a better story, though, it's helpful to reorder them so that we can more easily see which regions have the most and least measles cases. [See here for more about reordering categories](2027-03-03_faqs_week-07.qmd#i-want-my-bars-to-be-sorted-in-my-plot.-how-can-i-control-their-order). We can sort the data and then use `fct_inorder()` from the {forcats} package (also one of the nine that gets loaded with `library(tidyverse)`) to lock these region names in the right order:
 
 ```{r}
 #| label: plot-better-order
@@ -245,7 +247,7 @@ ggplot(cases_by_region_year, aes(x = region, y = total_cases)) +
 
 :::
 
-Alternatively you can stick something in that empty panel like your legend (though in this example it's better to not even have a legend because [it's redundant with the x-axis](2026-02-17_faqs_week-05.qmd#double-encoding-and-excessive-legends)). The `reposition_legend()` function from the {lemon} package makes this really easy:
+Alternatively you can stick something in that empty panel like your legend (though in this example it's better to not even have a legend because [it's redundant with the x-axis](2027-02-17_faqs_week-05.qmd#double-encoding-and-excessive-legends)). The `reposition_legend()` function from the {lemon} package makes this really easy:
 
 ```{r}
 #| label: plot-legend-corner
@@ -335,7 +337,7 @@ ggplot(cases_by_region_year, aes(x = region, y = total_cases)) +
 
 > Consider adding automatic commas to the x-axis by including `library(scales)` and adding `scale_x_continuous(labels = label_comma())`
 
-You can make nicer labels by formatting them with `label_comma()` (or any of the other `label_*()` functions) from the {scales} package. [See this FAQ question for more](2026-02-25_faqs_week-06.qmd#i-have-numbers-like-20000-and-want-them-formatted-with-commas-like-20000.-can-i-do-that-automatically) about different formatting functions.
+You can make nicer labels by formatting them with `label_comma()` (or any of the other `label_*()` functions) from the {scales} package. [See this FAQ question for more](2027-02-25_faqs_week-06.qmd#i-have-numbers-like-20000-and-want-them-formatted-with-commas-like-20000.-can-i-do-that-automatically) about different formatting functions.
 
 ```{r}
 #| label: comma-example

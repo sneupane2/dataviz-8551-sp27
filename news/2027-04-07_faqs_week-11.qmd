@@ -1,13 +1,15 @@
 ---
 title: "Week 11 FAQs"
 date: "2027-03-30T22:09"
+aliases:
+  - 2026-04-07_faqs_week-11.html
 categories: [FAQs]
 toc: true
 draft: true
 toc-depth: 4
 format:
   live-html:
-    output-file: 2026-04-07_faqs_week-11-live.html
+    output-file: 2027-04-07_faqs_week-11-live.html
     code-tools: true
     theme:
       - litera

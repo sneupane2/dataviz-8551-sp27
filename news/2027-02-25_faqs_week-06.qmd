@@ -1,6 +1,8 @@
 ---
 title: "Week 6 FAQs"
 date: "2027-02-23T23:18"
+aliases:
+  - 2026-02-25_faqs_week-06.html
 categories: [FAQs]
 toc-depth: 4
 draft: true
@@ -26,7 +28,7 @@ Yes! The answer keys for every assignment are on iCollege under "Content" and th
 
 ### How wide should my histogram bins be? What's the best rule to follow?
 
-There are no rules! [See this FAQ post from week 1 for more](2026-01-26_faqs_week-01.qmd#my-histogram-bars-are-too-wide-too-narrow-not-visible.-how-do-i-fix-that).
+There are no rules! [See this FAQ post from week 1 for more](2027-01-26_faqs_week-01.qmd#my-histogram-bars-are-too-wide-too-narrow-not-visible.-how-do-i-fix-that).
 
 ### What's the right/best/most appropriate/clearest way to communicate uncertainty?
 
@@ -80,7 +82,7 @@ Again, R can't read your mind, so it won't give you a message like "You used `An
 
 R *does* try to be more helpful when it can, though!
 
-Like, let's say you forget that you need to use `+` in between ggplot layers and you use a pipe (`|>`) instead ([remember the difference here](2026-02-03_faqs_week-03.qmd#why-do-we-sometimes-combine-code-with-and-sometimes-with)).
+Like, let's say you forget that you need to use `+` in between ggplot layers and you use a pipe (`|>`) instead ([remember the difference here](2027-02-03_faqs_week-03.qmd#why-do-we-sometimes-combine-code-with-and-sometimes-with)).
 
 ```{.r}
 ggplot(
@@ -152,7 +154,7 @@ ggplot(penguins, aes(x = body_mass, fill = species)) +
 
 Now there's good repetition with the alignments and good contrast in the title area.
 
-I'll use that same theme throughout a project. Typing all those little theme tweaks is annoying, but you can reuse them—[see this FAQ from week 5](2026-02-17_faqs_week-05.qmd#if-i-want-to-use-the-same-theme-for-all-the-plots-in-my-document-do-i-need-to-reuse-all-that-code-all-the-time)!
+I'll use that same theme throughout a project. Typing all those little theme tweaks is annoying, but you can reuse them—[see this FAQ from week 5](2027-02-17_faqs_week-05.qmd#if-i-want-to-use-the-same-theme-for-all-the-plots-in-my-document-do-i-need-to-reuse-all-that-code-all-the-time)!
 
 ```{r}
 #| label: make-my-theme

@@ -1,6 +1,8 @@
 ---
 title: "Week 9 FAQs"
 date: "2027-03-17T17:54"
+aliases:
+  - 2026-03-25_faqs_week-09.html
 categories: [FAQs]
 toc-depth: 4
 draft: true
@@ -18,7 +20,7 @@ knitr::opts_chunk$set(
 
 ### There are so many ggplot-specific R packages—how can we remember them or find them all?
 
-A couple weeks ago there was [a related FAQ about all R packages](2026-03-03_faqs_week-07.qmd#is-there-some-place-i-can-find-r-packages-there-are-so-many), and I gave you some helpful strategies for finding R packages in general.
+A couple weeks ago there was [a related FAQ about all R packages](2027-03-03_faqs_week-07.qmd#is-there-some-place-i-can-find-r-packages-there-are-so-many), and I gave you some helpful strategies for finding R packages in general.
 
 There are also a ton of packages related to {ggplot2} itself. How do you find those? How do I know about things like {ggridges} and {ggdist} and whatnot?
 
@@ -343,7 +345,7 @@ Which is better to use? That's entirely context-dependent—there are no right a
 
 ### What does `update_geom_defaults()` do?
 
-In the FAQs for session 5, [I mentioned the `theme_set()` function](2026-02-17_faqs_week-05.qmd#theme_set), which lets you set a theme for all plots in a document:
+In the FAQs for session 5, [I mentioned the `theme_set()` function](2027-02-17_faqs_week-05.qmd#theme_set), which lets you set a theme for all plots in a document:
 
 ```{r}
 #| message: false

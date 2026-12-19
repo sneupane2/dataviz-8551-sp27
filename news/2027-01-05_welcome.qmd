@@ -1,6 +1,8 @@
 ---
 title: "Welcome to class!"
 date: "2027-01-04T11:26"
+aliases:
+  - 2026-01-05_welcome.html
 categories: [getting started]
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: "LLMs are bad and dangerous for learning how to code in this class"
 date: "2027-01-26T11:27"
+aliases:
+  - 2026-01-27_llms-bad-for-learning-code.html
 categories: [advice]
 toc-depth: 4
 reference-location: margin

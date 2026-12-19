@@ -83,5 +83,5 @@ On iCollege, submit a PDF of your new poster, along with a PDF of your check-in 
 ::: {.callout-tip}
 ### Share!
 
-[As part of building class community](../news/2026-01-05_building-community.qmd), consider showing your redesigned poster to classmates and discussing the choices you made!
+[As part of building class community](../news/2027-01-05_building-community.qmd), consider showing your redesigned poster to classmates and discussing the choices you made!
 :::

@@ -1,6 +1,8 @@
 ---
 title: "Week 3 FAQs"
 date: "2027-02-02T16:28"
+aliases:
+  - 2026-02-03_faqs_week-03.html
 categories: [FAQs]
 toc-depth: 4
 draft: true
@@ -228,7 +230,7 @@ library(scales)
 library(gapminder)
 ```
 
-As mentioned [in this earlier list of tips](2026-01-26_cleaner-nicer-qmd-output.qmd#dont-install-packages-in-your-document), make sure you don't include code to install packages in your Quarto files. Like, don't include `install.packages("ggtext")` or whatever. If you do, R will reinstall that package every time you render your document, which is excessive and slow. All you need to do is load the package with `library()`
+As mentioned [in this earlier list of tips](2027-01-26_cleaner-nicer-qmd-output.qmd#dont-install-packages-in-your-document), make sure you don't include code to install packages in your Quarto files. Like, don't include `install.packages("ggtext")` or whatever. If you do, R will reinstall that package every time you render your document, which is excessive and slow. All you need to do is load the package with `library()`
 
 To help myself remember to not include package installation code in my document, I make an effort to either install packages with my mouse by clicking on the “Install” button in the Packages panel in RStudio, or only ever typing (or copying/pasting) code like `install.packages("whatever")` directly in the R console and never putting it in a chunk.
 

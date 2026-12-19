@@ -1,6 +1,8 @@
 ---
 title: "Class website future"
 date: "2027-04-24T12:57"
+aliases:
+  - 2026-05-02_website-future.html
 categories: [course details]
 draft: true
 ---

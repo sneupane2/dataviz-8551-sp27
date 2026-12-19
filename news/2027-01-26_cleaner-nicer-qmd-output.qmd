@@ -1,6 +1,8 @@
 ---
 title: "Making cleaner, nicer Quarto documents"
 date: "2027-01-25T23:21"
+aliases:
+  - 2026-01-26_cleaner-nicer-qmd-output.html
 categories: [advice]
 toc-depth: 5
 ---

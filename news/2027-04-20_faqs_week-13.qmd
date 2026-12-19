@@ -1,6 +1,8 @@
 ---
 title: "Week 13 FAQs"
 date: "2027-04-12T15:01"
+aliases:
+  - 2026-04-20_faqs_week-13.html
 categories: [FAQs]
 toc-depth: 4
 draft: true
@@ -97,7 +99,7 @@ Those all work and they all show the same data, but they're useful in different 
 
 Yep! A few of you tried this with your second mini projects! One way is to use facets for each time period you're interested in—though most of the time this isn't the best way because it's hard to visually compare filled areas like this.
 
-Here's an example with good ol' gapminder. We'll show how life expectancy changed between 1952 and 2007 ([using the skeleton technique I showed in the FAQs for week 12](2026-04-13_faqs_week-12.qmd#i-tried-to-make-a-map-and-countries-are-missingwhy)) (code hidden because it's long—click on the "▶︎ Code" button to see it):
+Here's an example with good ol' gapminder. We'll show how life expectancy changed between 1952 and 2007 ([using the skeleton technique I showed in the FAQs for week 12](2027-04-13_faqs_week-12.qmd#i-tried-to-make-a-map-and-countries-are-missingwhy)) (code hidden because it's long—click on the "▶︎ Code" button to see it):
 
 ```{r}
 #| warning: false
