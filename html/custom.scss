@@ -96,6 +96,14 @@ ol {
   padding-bottom: 1em;
 }
 
+.course-banner {
+  display: block;
+  width: 100%;
+  max-width: 920px;
+  height: auto;
+  margin: 0 auto 1.25rem;
+}
+
 .course-details {
   margin: 0 0 1em;
   border-bottom: 3px solid $gray-200;
